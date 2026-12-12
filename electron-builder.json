@@ -1,0 +1,30 @@
+{
+  "appId": "mx.examenjusto.desktop",
+  "productName": "ExamenJusto",
+  "copyright": "ExamenJusto",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "package.json"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "artifactName": "ExamenJusto-Instalador-Windows-${version}.${ext}"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "ExamenJusto",
+    "language": "1034"
+  }
+}

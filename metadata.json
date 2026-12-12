@@ -1,0 +1,6 @@
+{
+  "name": "ExamenJusto",
+  "description": "Herramienta de escritorio offline para docentes e instituciones que audita reactivos de opción múltiple, sugiere correcciones y analiza resultados de exámenes con base de datos local SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
